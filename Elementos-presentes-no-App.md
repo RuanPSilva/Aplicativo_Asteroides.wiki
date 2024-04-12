@@ -1,1 +1,1 @@
-<img src="IMG/1.jpeg"> 
+Para uma melhor navegação pelo App utilizamos de uma Navbar na parte inferior do aparelho, com botões para redirecionalos a outras telas do App, onde cada botão é identificado pelo seu próprio icone
