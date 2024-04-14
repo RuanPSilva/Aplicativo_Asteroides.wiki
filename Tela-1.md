@@ -1,4 +1,4 @@
-# Inicio do App
+# Menu
 A primeira tela do nosso é app, é uma tela de "carregamento", onde o cliente deve arrastar o dedo para cima para que o app possa abrir, logo após isso, somos apresentados à 2° e 3° tela do nosso programa, onde é nos apresentado uma pequena parte da história do jogo **Asteróides**
 
 # Navbar
