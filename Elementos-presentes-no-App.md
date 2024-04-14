@@ -7,7 +7,7 @@ Para a elaboração deste projeto, precisamos utilizar de alguns elementos bási
 Os códigos base para o desenvolvimento deste elemento são:
 
 ``` javascript
-  // Criacao de um botao
+  // Criacao de um botao (EXEMPLO)
   IconButton(
     onPressed: () {},
     icon: const Icon(Icons.sunny),
@@ -35,9 +35,40 @@ Os códigos base para o desenvolvimento deste elemento são:
 Os códigos base para o desenvolvimento deste elemento são:
 
 ``` javascript
-  // Criacao de uma imagem 
+  // Criacao de uma imagem (EXEMPLO)
   const Image(
   image: NetworkImage('https://flutter.github.io/assets-for-api-docs/assets/widgets/owl.jpg'),
+)
+```
+# Carrossel de Imagens
+Os códigos base para o desenvolvimento deste elemento são:
+
+``` javascript
+  // Criacao de um carrossel de imagens (EXEMPLO)
+  List<String> images = [
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTIZccfNPnqalhrWev-Xo7uBhkor57_rKbkw&usqp=CAU",
+    "https://wallpaperaccess.com/full/2637581.jpg",
+    "https://images.wallpapersden.com/image/download/purple-sunrise-4k-vaporwave_bGplZmiUmZqaraWkpJRmbmdlrWZlbWU.jpg",
+    "https://uhdwallpapers.org/uploads/converted/20/01/14/the-mandalorian-5k-1920x1080_477555-mm-90.jpg"
+  ];
+
+  PageView.builder(
+            itemCount: 2,
+            pageSnapping: true,
+            itemBuilder: (context,pagePosition){
+              return Container(
+                margin: EdgeInsets.all(10),
+                child: Image.network());
+            })
+
+  PageView.builder(
+  itemCount: 2,
+  pageSnapping: true,
+  itemBuilder: (context,pagePosition){
+  return Container(
+    margin: EdgeInsets.all(10),
+    child: Image.network(images[pagePosition]));
+})
 )
 ```
 
