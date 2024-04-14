@@ -2,4 +2,5 @@
 
 Desenvolvemos este App com o intuito de entregar diversas informações do jogo as pessoas, em relação a jogabilidade, elementos presentes dentro do jogo e as novidades que a comunidade vem anunciando. O App foi desenvolvido com base nas principais características do game, por se tratar de um game que fez muito sucesso e que marcou a infância de várias pessoas no passado, merecia algo digno de sua história.
 
-![](https://www.google.com/imgres?q=Jogo%20Asteroids%20pc%20wallpaper&imgurl=https%3A%2F%2Fstore-images.s-microsoft.com%2Fimage%2Fapps.61296.13510798887177504.6728b6aa-acbb-4fd6-b0fd-9bc2093863c5.7b087c0e-40bf-48b8-8e3d-a2421433953f%3Fw%3D672%26h%3D378%26q%3D80%26mode%3Dletterbox%26background%3D%2523FFE4E4E4%26format%3Djpg&imgrefurl=https%3A%2F%2Fwww.microsoft.com%2Fpt-br%2Fp%2Fasteroids-arcade-classic%2F9nblggh5lp95&docid=Qwc0AbuBu1122M&tbnid=rVxTmKi_6Qu-cM&vet=12ahUKEwjIsbaXxcKFAxVKq5UCHVTEAQ4QM3oECGUQAA..i&w=672&h=378&hcb=2&ved=2ahUKEwjIsbaXxcKFAxVKq5UCHVTEAQ4QM3oECGUQAA)
+![](https://github.com/davin4sciment0/Aplicativo_Asteroides/assets/127548240/07854e6f-a2c8-4ec1-a923-a34c8b7daf13)
+_Jogo Asteróides 1979_
