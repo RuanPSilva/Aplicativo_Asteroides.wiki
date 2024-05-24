@@ -1,9 +1,8 @@
 # Códigos utilizados
-  Os códigos a seguir foram utilizados para a criação do aplicativo, (main.dart) foi usado para chamar as outras telas do "APP"
 
 ## main.dart
 
-´´´ dart 
+```Dart 
 
 import 'package:flutter/material.dart'; 
 // Importa o pacote Flutter Material para uso de widgets e recursos visuais
@@ -121,10 +120,12 @@ class _MyHomePageState extends State<MyHomePage> {
   }
  }
 }
-´´´
+```
 
 ## historia.dart
 
+
+``` Dart
 import 'package:flutter/material.dart'; 
 // Importa o pacote Flutter Material para uso de widgets e recursos visuais
 
@@ -195,8 +196,10 @@ class HistoriaPage extends StatelessWidget {
     );
   }
 }
+```
 
 ## jogabilidade.dart
+```Dart
 import 'package:flutter/material.dart'; 
 // Importa o pacote Flutter Material para uso de widgets e recursos visuais
 
@@ -269,5 +272,117 @@ class JogabilidadePage extends StatelessWidget {
     );
   }
 }
+```
 
 ## novidades.dart
+
+```Dart
+import 'package:flutter/material.dart'; 
+// Importa o pacote Flutter Material para uso de widgets e recursos visuais
+
+class NovidadesPage extends StatelessWidget { 
+  // Define a classe NovidadesPage como um StatelessWidget
+  @override
+  Widget build(BuildContext context) { 
+    // Método responsável por construir o widget
+    return Container( 
+      // Container para estruturação do conteúdo
+      color: Color.fromARGB(255, 116, 115, 115), 
+      // Cor de fundo do container
+      child: Center( 
+        // Centraliza o conteúdo do container
+        child: Column( 
+          // Coluna de widgets
+          mainAxisAlignment: MainAxisAlignment.center, 
+          // Alinha os widgets verticalmente ao centro
+          children: [ 
+            // Lista de widgets filhos da coluna
+            Text( 
+              // Widget de texto
+              'Novidades', 
+              // Conteúdo do texto
+              style: TextStyle( 
+                // Estilo do texto
+                fontSize: 30, 
+                // Tamanho da fonte
+                fontWeight: FontWeight.bold, 
+                // Peso da fonte (negrito)
+                color: Colors.white, 
+                // Cor do texto
+              ),
+            ),
+            SizedBox(height: 5), 
+            // Espaçamento vertical
+            Image.network( 
+              // Widget de imagem com URL da imagem
+              'img/novidades.jpg', 
+              // URL da imagem
+              height: 400, 
+              // Altura da imagem
+              width: 300, 
+              // Largura da imagem
+            ),
+            SizedBox(height: 5), 
+            // Espaçamento vertical
+            Padding( 
+              // Widget de preenchimento para espaçamento lateral
+              padding: EdgeInsets.symmetric(horizontal: 50), 
+              // Preenchimento horizontal
+              child: Text( 
+                // Widget de texto com preenchimento lateral
+                'Asteroids, o clássico game de Atari lançado em 1979, ganhará uma nova versão chamada Asteroids: Outpost. Agora, o jogo será em mundo aberto, terá um multiplayer e será exclusivo para PC.', 
+                // Conteúdo do texto
+                style: TextStyle( 
+                  // Estilo do texto
+                  fontSize: 14, 
+                  // Tamanho da fonte
+                  color: Colors.white, 
+                  // Cor do texto
+                ),
+                textAlign: TextAlign.center, 
+                // Alinhamento do texto (centralizado)
+              ),
+            ),
+            SizedBox(height: 30), 
+            // Espaçamento vertical
+            Padding( 
+              // Widget de preenchimento para espaçamento lateral
+              padding: EdgeInsets.symmetric(horizontal: 50), 
+              // Preenchimento horizontal
+              child: Text( 
+                // Widget de texto com preenchimento lateral
+                'A empresa responsável pelo desenvolvimento é a Salty Games - ainda não há uma data de lançamento anunciada.', 
+                // Conteúdo do texto
+                style: TextStyle(
+                   // Estilo do texto
+                  fontSize: 14, 
+                  // Tamanho da fonte
+                  color: Colors.white, 
+                  // Cor do texto
+                ),
+                textAlign: TextAlign.center,
+                 // Alinhamento do texto (centralizado)
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+```
+# Para que eles servem?
+
+### (main.dart) Os códigos a seguir foram utilizados para a criação do aplicativo. foi usado para chamar as outras telas do "APP" 
+
+### (historia.dart) Foi usada para contar um pouco da história do jogo e contém uma imagem 
+
+### (jogabilidade.dart) Foi utilizada para mostrar a jogabilidade do jogo e também contem uma imagem
+
+### (novidades.dart) Nesse código foi um adicional que fizemos e colocamos um jogo que se inspirou em "Asteroids" e lançou uma nova versão do jogo sendo o nome do jogo "Asteroids Outpost"
+
+
+
+# Vídeo do APP funcionando
+
