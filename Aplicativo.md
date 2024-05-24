@@ -3,7 +3,8 @@
 
 ## main.dart
 
-{
+´´´ dart 
+
 import 'package:flutter/material.dart'; 
 // Importa o pacote Flutter Material para uso de widgets e recursos visuais
 import 'historia.dart'; 
@@ -120,7 +121,7 @@ class _MyHomePageState extends State<MyHomePage> {
   }
  }
 }
-
+´´´
 
 ## historia.dart
 
