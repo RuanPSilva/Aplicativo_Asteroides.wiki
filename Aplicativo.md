@@ -186,8 +186,8 @@ class HistoriaPage extends StatelessWidget {
                   color: Colors.white, 
                   // Cor do texto
                 ),
-                textAlign: TextAlign.center, 
-                // Alinhamento do texto (centralizado)
+                textAlign: TextAlign.left, 
+                // Alinhamento do texto (Alinhamento esquerda)
               ),
             ),
           ],
@@ -262,8 +262,8 @@ class JogabilidadePage extends StatelessWidget {
                   color: Colors.white,
                    // Cor do texto
                 ),
-                textAlign: TextAlign.center, 
-                // Alinhamento do texto (centralizado)
+                textAlign: TextAlign.left, 
+                // Alinhamento do texto (Alinhamento esquerda)
               ),
             ),
           ],
@@ -339,8 +339,8 @@ class NovidadesPage extends StatelessWidget {
                   color: Colors.white, 
                   // Cor do texto
                 ),
-                textAlign: TextAlign.center, 
-                // Alinhamento do texto (centralizado)
+                textAlign: TextAlign.left, 
+                // Alinhamento do texto (Alinhamento esquerda)
               ),
             ),
             SizedBox(height: 30), 
@@ -360,8 +360,8 @@ class NovidadesPage extends StatelessWidget {
                   color: Colors.white, 
                   // Cor do texto
                 ),
-                textAlign: TextAlign.center,
-                 // Alinhamento do texto (centralizado)
+                textAlign: TextAlign.left,
+                 // Alinhamento do texto (Alinhamento esquerda)
               ),
             ),
           ],
@@ -374,13 +374,13 @@ class NovidadesPage extends StatelessWidget {
 ```
 # Para que eles servem?
 
-### (main.dart) Os códigos a seguir foram utilizados para a criação do aplicativo. foi usado para chamar as outras telas do "APP" 
+(main.dart) Os códigos a seguir foram utilizados para a criação do aplicativo. foi usado para chamar as outras telas do "APP" 
 
-### (historia.dart) Foi usada para contar um pouco da história do jogo e contém uma imagem 
+(historia.dart) Foi usada para contar um pouco da história do jogo e contém uma imagem 
 
-### (jogabilidade.dart) Foi utilizada para mostrar a jogabilidade do jogo e também contem uma imagem
+(jogabilidade.dart) Foi utilizada para mostrar a jogabilidade do jogo e também contem uma imagem
 
-### (novidades.dart) Nesse código foi um adicional que fizemos e colocamos um jogo que se inspirou em "Asteroids" e lançou uma nova versão do jogo sendo o nome do jogo "Asteroids Outpost"
+(novidades.dart) Nesse código foi um adicional que fizemos e colocamos um jogo que se inspirou em "Asteroids" e lançou uma nova versão do jogo sendo o nome do jogo "Asteroids Outpost"
 
 
 
