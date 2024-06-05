@@ -422,3 +422,5 @@ class NovidadesPage extends StatelessWidget {
 
 # Vídeo do APP funcionando
 
+https://github.com/RuanPSilva/Aplicativo_Asteroides/assets/128431007/bf8cf18c-c2d1-485f-859f-cf9f8d4343a2
+
