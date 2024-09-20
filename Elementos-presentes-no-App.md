@@ -1,19 +1,7 @@
 Para a elaboração deste projeto, precisamos utilizar de alguns elementos básicos para dar vida ao App, como:
-* Botões
 * Textos
 * Imagens
-
-# Botões
-Os códigos base para o desenvolvimento deste elemento são:
-
-``` javascript
-  // Criacao de um botao (EXEMPLO)
-  IconButton(
-    onPressed: () {},
-    icon: const Icon(Icons.sunny),
-  ),
-```
-
+    
 # Textos
 Os códigos base para o desenvolvimento deste elemento são:
 
