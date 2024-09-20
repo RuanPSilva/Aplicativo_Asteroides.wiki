@@ -5,4 +5,5 @@ A primeira tela do nosso é app, é uma tela de "carregamento", onde o cliente d
 Um detalhe pequeno porém importante para a imerção do cliente, é a sua navbar, onde ela mudará conforme os os icones forem tocados.
 <br><br>
 
-![322310128-f5014aba-faed-47c4-a22e-4e0ebe4aad3f](https://github.com/user-attachments/assets/0afd4772-1728-459c-9ef3-2e2162c99e2c)
+![Captura de tela 2024-09-20 110438](https://github.com/user-attachments/assets/d7705cae-1f9c-4a0e-ac10-2ff4f6ade1ec)
+
