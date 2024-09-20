@@ -25,7 +25,7 @@ Os códigos base para o desenvolvimento deste elemento são:
 ``` javascript
   // Criacao de uma imagem (EXEMPLO)
   const Image(
-  image: NetworkImage('https://flutter.github.io/assets-for-api-docs/assets/widgets/owl.jpg'),
+  image: Image.asset('https://flutter.github.io/assets-for-api-docs/assets/widgets/owl.jpg'),
 )
 ```
 # Imagens para exemplo 🖼️
