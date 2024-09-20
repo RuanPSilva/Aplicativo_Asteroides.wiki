@@ -1,6 +1,7 @@
 Esse diagrama foi as modificações que fizemos no app 
 
-Foto
+![981aafcd-9fb6-41e7-aecd-a62c31329c41](https://github.com/user-attachments/assets/245575ae-b67d-45ac-9171-913dc814ede6)
+
 
 ## Jogo
 
