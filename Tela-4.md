@@ -1,13 +1,14 @@
 # Curiosidades
 
+
+
 Nessa tela colocamos dois jogos que usaram o Asteroids de 1979 como referência ao seu jogo sendo um deles o Geometry Wars 
 e o outro sendo o Astro Duel
 
 
 
 
-Nos links a seguir colocamos a gameplay dos jogos e fotos que foram colocados no app
-
+## Nos links a seguir colocamos a gameplay dos jogos e fotos que foram colocados no app
 ## Geometry Wars
 
 ##  https://www.youtube.com/watch?v=m_zw-5nT8BM
