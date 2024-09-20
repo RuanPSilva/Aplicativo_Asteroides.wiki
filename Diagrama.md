@@ -5,10 +5,10 @@ Esse diagrama foi as modificações que fizemos no app
 
 ## Jogo
 
-Foi colocado na tela 1 colocando as informações da empresa e seus detalhes
+Nessa classe colocamos as informações da empresa, sua historia e também os outros jogos que colocamos na última tela 
 
 ## Conteúdo 
-Essa clase foi as novas coisas que adicionamos 
+Essa classe está sendo utilizada para adicionar novos conteúdos e novas imagens que é ligado a classe Imagem
 
 ## Imagem
 Armazenamos e colocamos os patrões de imagem nessa classe para que se torne funcional 
